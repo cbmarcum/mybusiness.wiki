@@ -1,0 +1,17 @@
+_source format AsciiDoc_
+
+== Deploying
+*Maven Local*
+[source,bash]
+----
+./gradlew clean
+./grailsw install
+----
+
+*Bintray*
+[source,bash]
+----
+./gradlew clean
+./gradlew -Dgrails.env=prod uploadArchives
+----
+Archives are placed in build/myRepo
