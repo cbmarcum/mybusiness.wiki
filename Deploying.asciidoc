@@ -15,3 +15,8 @@ _source format AsciiDoc_
 ./gradlew -Dgrails.env=prod uploadArchives
 ----
 Archives are placed in build/myRepo
+
+Log into https://bintray.com/cmarcum[https://bintray.com/cmarcum]
+Upload pom, compiled jar, source, and javadoc jars and their .md5 files. 
+sha1 files are not accepted.
+Publish after uploading.
