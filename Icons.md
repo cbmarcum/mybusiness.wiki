@@ -3,7 +3,8 @@ As of MyBusiness 4 and the switch to the Sell theme using Bootstrap 5 we now are
 
 We are including `bootstrap-icon-1.5.0` in `assets` which include fonts, individual SVG files and combined SVG files.
 
-## Reference (Preferred)
+## Using Sprite
+Preferred over `image` as you can color with `fill="currentColor"`
 ```
 <svg class="bi text-danger" width="12" height="12" >
     <use xlink:href="/assets/bootstrap-icons.svg#suit-diamond-fill"/>
@@ -23,5 +24,5 @@ TODO: add how to import them...
 </svg>
 ```
 
-
+For more on usage see [https://icons.getbootstrap.com/#usage](https://icons.getbootstrap.com/#usage)
 
